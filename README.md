@@ -1,19 +1,19 @@
 <div align="center">
 
-<img src="./assets/anime-hero.gif" width="100%" alt="Ravindra Kumawat — anime developer banner" />
+<img src="./assets/anime-hero.webp" width="100%" alt="Ravindra Kumawat — Shadow Monarch anime banner" />
 
 <br/>
 
 <a href="https://github.com/ravindrakumavat">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=820&lines=Final-Year+Student+%27%32%37+%7C+Aspiring+AI+Engineer+%7C+Pune%2C+India;Oracle+Certified+%C3%97%32+%E2%80%94+%39%38%25+in+both+exams;Creator+of+College+Companion+%E2%80%94+live%2C+tested%2C+shipped;RmemFab+%E2%80%94+Meta+Global+AI+Developer+Hackathon;GHOSTLINK+%E2%80%94+an+SOS+mesh+that+works+with+zero+network" alt="Typing headline" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=A855F7&center=true&vCenter=true&width=820&lines=Final-Year+Student+%27%32%37+%7C+Aspiring+AI+Engineer+%7C+Pune%2C+India;Oracle+Certified+%C3%97%32+%E2%80%94+%39%38%25+in+both+exams;Creator+of+College+Companion+%E2%80%94+live%2C+tested%2C+shipped;RmemFab+%E2%80%94+Meta+Global+AI+Developer+Hackathon;GHOSTLINK+%E2%80%94+an+SOS+mesh+that+works+with+zero+network" alt="Typing headline" />
 </a>
 
 <br/>
 
-<a href="https://ravin.is-a.dev"><img src="https://img.shields.io/badge/Portfolio-ravin.is--a.dev-22D3EE?style=for-the-badge&logo=googlechrome&logoColor=090d16" alt="Portfolio" /></a>
+<a href="https://ravin.is-a.dev"><img src="https://img.shields.io/badge/Portfolio-ravin.is--a.dev-A855F7?style=for-the-badge&logo=googlechrome&logoColor=090d16" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/ravindra-kumawat-5334a831a"><img src="https://img.shields.io/badge/LinkedIn-Connect-8B5CF6?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://college-companion-nine.vercel.app"><img src="https://img.shields.io/badge/Live_App-College_Companion-00F0FF?style=for-the-badge&logo=vercel&logoColor=090d16" alt="College Companion live app" /></a>
-<a href="mailto:ravin.workk@gmail.com"><img src="https://img.shields.io/badge/Email-Get_In_Touch-0d1117?style=for-the-badge&logo=gmail&logoColor=22D3EE" alt="Email" /></a>
+<a href="https://college-companion-nine.vercel.app"><img src="https://img.shields.io/badge/Live_App-College_Companion-C084FC?style=for-the-badge&logo=vercel&logoColor=090d16" alt="College Companion live app" /></a>
+<a href="mailto:ravin.workk@gmail.com"><img src="https://img.shields.io/badge/Email-Get_In_Touch-0d1117?style=for-the-badge&logo=gmail&logoColor=A855F7" alt="Email" /></a>
 <img src="https://komarev.com/ghpvc/?username=ravindrakumavat&label=Profile%20Views&color=8B5CF6&style=for-the-badge" alt="Profile views" />
 
 </div>
@@ -30,7 +30,7 @@
 
 ### ⚔️ Who I am
 
-<img align="right" width="330" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ravindrakumavat&layout=compact&bg_color=0d1117&title_color=22d3ee&text_color=c9d1d9&border_color=30363d&border_radius=10&langs_count=8" alt="Top languages" />
+<img align="right" width="330" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ravindrakumavat&layout=compact&bg_color=0d1117&title_color=a855f7&text_color=c9d1d9&border_color=30363d&border_radius=10&langs_count=8" alt="Top languages" />
 
 I'm a final-year student from **Pune** building toward one role: **AI Engineer**. Not by collecting tutorials — by shipping systems that have to survive real users, real exams, and, in one case, *no network at all*.
 
@@ -81,11 +81,11 @@ public class Ravindra {
 
 <div align="center">
 
-<a href="https://github.com/ravindrakumavat/college-companion"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ravindrakumavat&repo=college-companion&bg_color=0d1117&title_color=22d3ee&text_color=c9d1d9&icon_color=8b5cf6&border_color=30363d&border_radius=10" alt="College Companion repo" /></a>
-<a href="https://github.com/ravindrakumavat/GHOSTLINK"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ravindrakumavat&repo=GHOSTLINK&bg_color=0d1117&title_color=22d3ee&text_color=c9d1d9&icon_color=8b5cf6&border_color=30363d&border_radius=10" alt="GHOSTLINK repo" /></a>
+<a href="https://github.com/ravindrakumavat/college-companion"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ravindrakumavat&repo=college-companion&bg_color=0d1117&title_color=a855f7&text_color=c9d1d9&icon_color=8b5cf6&border_color=30363d&border_radius=10" alt="College Companion repo" /></a>
+<a href="https://github.com/ravindrakumavat/GHOSTLINK"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ravindrakumavat&repo=GHOSTLINK&bg_color=0d1117&title_color=a855f7&text_color=c9d1d9&icon_color=8b5cf6&border_color=30363d&border_radius=10" alt="GHOSTLINK repo" /></a>
 
-<a href="https://github.com/ravindrakumavat/mythos-engine"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ravindrakumavat&repo=mythos-engine&bg_color=0d1117&title_color=22d3ee&text_color=c9d1d9&icon_color=8b5cf6&border_color=30363d&border_radius=10" alt="Mythos Engine repo" /></a>
-<a href="https://github.com/ravindrakumavat/GST-INVOICE"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ravindrakumavat&repo=GST-INVOICE&bg_color=0d1117&title_color=22d3ee&text_color=c9d1d9&icon_color=8b5cf6&border_color=30363d&border_radius=10" alt="GST Invoice repo" /></a>
+<a href="https://github.com/ravindrakumavat/mythos-engine"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ravindrakumavat&repo=mythos-engine&bg_color=0d1117&title_color=a855f7&text_color=c9d1d9&icon_color=8b5cf6&border_color=30363d&border_radius=10" alt="Mythos Engine repo" /></a>
+<a href="https://github.com/ravindrakumavat/GST-INVOICE"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ravindrakumavat&repo=GST-INVOICE&bg_color=0d1117&title_color=a855f7&text_color=c9d1d9&icon_color=8b5cf6&border_color=30363d&border_radius=10" alt="GST Invoice repo" /></a>
 
 </div>
 
@@ -104,7 +104,7 @@ public class Ravindra {
 <img src="https://img.shields.io/badge/HackerRank-SQL_(Advanced)-00EA64?style=flat-square&logo=hackerrank&logoColor=black" alt="HackerRank SQL Advanced" />
 <img src="https://img.shields.io/badge/HackerRank-Java-00EA64?style=flat-square&logo=hackerrank&logoColor=black" alt="HackerRank Java" />
 <img src="https://img.shields.io/badge/OpenCV-Computer_Vision-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV" />
-<img src="https://img.shields.io/badge/BLE_+_Nearby-Mesh_Networking-22D3EE?style=flat-square&logo=bluetooth&logoColor=090d16" alt="BLE mesh" />
+<img src="https://img.shields.io/badge/BLE_+_Nearby-Mesh_Networking-A855F7?style=flat-square&logo=bluetooth&logoColor=090d16" alt="BLE mesh" />
 
 </div>
 
@@ -131,12 +131,12 @@ public class Ravindra {
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=ravindrakumavat&show_icons=true&bg_color=0d1117&title_color=22d3ee&icon_color=8b5cf6&text_color=c9d1d9&border_color=30363d&border_radius=10" alt="GitHub stats" />
-<img height="165" src="https://streak-stats.demolab.com/?user=ravindrakumavat&background=0d1117&ring=22d3ee&fire=8b5cf6&currStreakNum=22d3ee&sideNums=c9d1d9&sideLabels=8b949e&dates=8b949e&border=30363d&border_radius=10" alt="GitHub streak" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=ravindrakumavat&show_icons=true&bg_color=0d1117&title_color=a855f7&icon_color=8b5cf6&text_color=c9d1d9&border_color=30363d&border_radius=10" alt="GitHub stats" />
+<img height="165" src="https://streak-stats.demolab.com/?user=ravindrakumavat&background=0d1117&ring=a855f7&fire=8b5cf6&currStreakNum=a855f7&sideNums=c9d1d9&sideLabels=8b949e&dates=8b949e&border=30363d&border_radius=10" alt="GitHub streak" />
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ravindrakumavat&bg_color=0d1117&color=22d3ee&line=8b5cf6&point=ffffff&area=true&area_color=8b5cf6&hide_border=false&border_color=30363d" width="100%" alt="Contribution activity graph" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ravindrakumavat&bg_color=0d1117&color=a855f7&line=8b5cf6&point=ffffff&area=true&area_color=8b5cf6&hide_border=false&border_color=30363d" width="100%" alt="Contribution activity graph" />
 
 <br/>
 
@@ -154,7 +154,7 @@ public class Ravindra {
 
 ### 🤝 Let's build something that survives production
 
-<a href="https://ravin.is-a.dev"><img src="https://img.shields.io/badge/🌐_Portfolio-ravin.is--a.dev-22D3EE?style=for-the-badge&logoColor=090d16" alt="Portfolio" /></a>
+<a href="https://ravin.is-a.dev"><img src="https://img.shields.io/badge/🌐_Portfolio-ravin.is--a.dev-A855F7?style=for-the-badge&logoColor=090d16" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/ravindra-kumawat-5334a831a"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://www.instagram.com/ravinn_3"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 <a href="mailto:ravin.workk@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
