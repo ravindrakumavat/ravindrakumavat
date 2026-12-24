@@ -136,7 +136,6 @@ public class Ravindra {
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ravindrakumavat&bg_color=0d1117&color=22d3ee&line=8b5cf6&point=ffffff&area=true&area_color=8b5cf6&hide_border=false&border_color=30363d" width="100%" alt="Contribution activity graph" />
 
 <br/>
 
