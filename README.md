@@ -56,7 +56,8 @@ public class Ravindra {
         "Oracle OCI AI Foundations Associate — 98%",
         "College Companion — live, 151 tests, real college workflows",
         "RmemFab — Meta Global AI Developer Hackathon",
-        "GHOSTLINK — SOS mesh with zero cellular network"
+        "GHOSTLINK — SOS mesh with zero cellular network",
+        "GestureAssist — real-time hand-gesture control (OpenCV + MediaPipe)"
     };
 
     boolean openToInternships = true;   // software / AI engineering
@@ -76,6 +77,7 @@ public class Ravindra {
 | **[College Companion](https://github.com/ravindrakumavat/college-companion)**<br/>🏫 Flagship · [Live app ↗](https://college-companion-nine.vercel.app) | Full college-operations platform — attendance, timetables, assignments, fees, notices. Server-side 2FA, sign-out-everywhere, invite verification, PWA, role-based access for admins / teachers / students. | 🟢 **Live in production**<br/>151 tests · CI green |
 | **RmemFab**<br/>🧠 Meta Global AI Developer Hackathon | Simulation studio for **remote-memory architectures** — configure an architecture, run workloads, watch memory-policy behaviour. I built the frontend dashboard & visualisation, and integrated **Muse Spark** (via Baseten) for natural-language scenarios + telemetry-grounded bottleneck analysis. | 🟣 **Hackathon build**<br/>Muse Spark integration |
 | **[GHOSTLINK](https://github.com/ravindrakumavat/GHOSTLINK)**<br/>🆘 Offline emergency mesh | Emergency communication when towers are down: Flutter app, **BLE + Google Nearby Connections mesh** relay, real-time GPS victim tracking, injury triage, FastAPI backend, MapLibre markers. No cellular network required. | 🟡 **Working prototype**<br/>Flutter · Dart · FastAPI |
+| **[GestureAssist](https://github.com/ravindrakumavat/GestureAssist)**<br/>🖐️ Computer-vision gesture control | Hands-free computer control from a webcam — **21-point MediaPipe hand tracking** drives a smoothed virtual mouse with pinch-to-click cursor freeze, two-finger scroll, media/window/presentation modes, hold-to-activate safety gestures and a fist emergency stop. | 🟢 **Working build**<br/>Python · OpenCV · MediaPipe |
 | **[Mythos Engine](https://github.com/ravindrakumavat/mythos-engine)**<br/>🧬 3-agent AI studio · [Live ↗](https://mythos-engine.streamlit.app) | Stateful **3-agent orchestration** (architect → visual director → peer-reviewer) with persistent active memory, turning frontier-science moonshots into branching graphic novels with live telemetry. Built for the Meta Global AI Developer Hackathon. | 🟢 **Live demo**<br/>Python · Streamlit |
 | **[GST Invoice Generator](https://github.com/ravindrakumavat/GST-INVOICE)**<br/>🧾 Real-business tooling | GST-compliant invoice generator for a real shop workflow — dynamic rows, live tax/discount maths, INR/USD, UPI/cash/card, print-to-PDF. Zero backend, runs entirely in the browser. | 🟢 **In real use**<br/>HTML · CSS · Vanilla JS |
 
@@ -112,7 +114,7 @@ public class Ravindra {
 | :--- | :--- |
 | **Languages** | Java · Python · TypeScript · JavaScript · Dart · C/C++ · SQL |
 | **Frontend / Mobile** | React · Next.js · Vite · Flutter (Material 3) · Tailwind CSS |
-| **Backend / AI** | FastAPI · Node.js · REST APIs · Muse Spark · Baseten · OpenCV |
+| **Backend / AI** | FastAPI · Node.js · REST APIs · Muse Spark · Baseten · OpenCV · MediaPipe |
 | **Data / Infra** | MySQL · SQLite · Vercel · GitHub Actions · BLE · Google Nearby Connections |
 
 <img src="./assets/divider.svg" width="100%" alt="" />
