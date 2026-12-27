@@ -35,7 +35,7 @@
 I'm a final-year student from **Pune** building toward one role: **AI Engineer**. Not by collecting tutorials — by shipping systems that have to survive real users, real exams, and, in one case, *no network at all*.
 
 - 🧠 **AI systems** — LLM apps with Muse Spark, agentic pipelines, memory-architecture simulation
-- 📱 **Offline-first engineering** — BLE / Nearby Connections mesh, SQLite, sync that doesn't lose data
+- 📱 **Offline-first engineering** — native BLE GATT relay, local outbox, sync that doesn't lose data
 - 🏫 **Production web apps** — auth, 2FA, payments-ready, tested, deployed, monitored
 - ☕ **Core stack** — Java · Python · SQL first; React · Flutter · FastAPI to ship it
 
@@ -76,7 +76,7 @@ public class Ravindra {
 | :--- | :--- | :--- |
 | **[College Companion](https://github.com/ravindrakumavat/college-companion)**<br/>🏫 Flagship · [Live app ↗](https://college-companion-nine.vercel.app) | Full college-operations platform — attendance, timetables, assignments, fees, notices. Server-side 2FA, sign-out-everywhere, invite verification, PWA, role-based access for admins / teachers / students. | 🟢 **Live in production**<br/>151 tests · CI green |
 | **RmemFab**<br/>🧠 Meta Global AI Developer Hackathon | Simulation studio for **remote-memory architectures** — configure an architecture, run workloads, watch memory-policy behaviour. I built the frontend dashboard & visualisation, and integrated **Muse Spark** (via Baseten) for natural-language scenarios + telemetry-grounded bottleneck analysis. | 🟣 **Hackathon build**<br/>Muse Spark integration |
-| **[GHOSTLINK](https://github.com/ravindrakumavat/GHOSTLINK)**<br/>🆘 Offline emergency mesh | Emergency communication when towers are down: Flutter app, **BLE + Google Nearby Connections mesh** relay, real-time GPS victim tracking, injury triage, FastAPI backend, MapLibre markers. No cellular network required. | 🟡 **Working prototype**<br/>Flutter · Dart · FastAPI |
+| **[GHOSTLINK](https://github.com/ravindrakumavat/GHOSTLINK)**<br/>🆘 Offline emergency SOS relay | Emergency SOS when towers are down: offline-first Flutter app queues SOS locally, relays phone-to-phone over a **native Kotlin BLE GATT** link, and auto-syncs to a **FastAPI + SQLite backend live on Render** the moment any device regains internet — with priority triage by injury, victim count and battery, and victim locations on flutter_map. No cellular network required. | 🟡 **Working prototype**<br/>Flutter · Kotlin BLE · FastAPI |
 | **[GestureAssist](https://github.com/ravindrakumavat/GestureAssist)**<br/>🖐️ Computer-vision gesture control | Hands-free computer control from a webcam — **21-point MediaPipe hand tracking** drives a smoothed virtual mouse with pinch-to-click cursor freeze, two-finger scroll, media/window/presentation modes, hold-to-activate safety gestures and a fist emergency stop. | 🟢 **Working build**<br/>Python · OpenCV · MediaPipe |
 | **[Mythos Engine](https://github.com/ravindrakumavat/mythos-engine)**<br/>🧬 3-agent AI studio · [Live ↗](https://mythos-engine.streamlit.app) | Stateful **3-agent orchestration** (architect → visual director → peer-reviewer) with persistent active memory, turning frontier-science moonshots into branching graphic novels with live telemetry. Built for the Meta Global AI Developer Hackathon. | 🟢 **Live demo**<br/>Python · Streamlit |
 | **[GST Invoice Generator](https://github.com/ravindrakumavat/GST-INVOICE)**<br/>🧾 Real-business tooling | GST-compliant invoice generator for a real shop workflow — dynamic rows, live tax/discount maths, INR/USD, UPI/cash/card, print-to-PDF. Zero backend, runs entirely in the browser. | 🟢 **In real use**<br/>HTML · CSS · Vanilla JS |
@@ -106,7 +106,7 @@ public class Ravindra {
 <img src="https://img.shields.io/badge/HackerRank-SQL_(Advanced)-00EA64?style=flat-square&logo=hackerrank&logoColor=black" alt="HackerRank SQL Advanced" />
 <img src="https://img.shields.io/badge/HackerRank-Java-00EA64?style=flat-square&logo=hackerrank&logoColor=black" alt="HackerRank Java" />
 <img src="https://img.shields.io/badge/OpenCV-Computer_Vision-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV" />
-<img src="https://img.shields.io/badge/BLE_+_Nearby-Mesh_Networking-22D3EE?style=flat-square&logo=bluetooth&logoColor=090d16" alt="BLE mesh" />
+<img src="https://img.shields.io/badge/BLE_GATT-Mesh_Networking-22D3EE?style=flat-square&logo=bluetooth&logoColor=090d16" alt="BLE GATT mesh" />
 
 </div>
 
@@ -115,7 +115,7 @@ public class Ravindra {
 | **Languages** | Java · Python · TypeScript · JavaScript · Dart · C/C++ · SQL |
 | **Frontend / Mobile** | React · Next.js · Vite · Flutter (Material 3) · Tailwind CSS |
 | **Backend / AI** | FastAPI · Node.js · REST APIs · Muse Spark · Baseten · OpenCV · MediaPipe |
-| **Data / Infra** | MySQL · SQLite · Vercel · GitHub Actions · BLE · Google Nearby Connections |
+| **Data / Infra** | MySQL · SQLite · Vercel · Render · GitHub Actions · BLE GATT |
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
