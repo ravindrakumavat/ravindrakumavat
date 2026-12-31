@@ -38,7 +38,7 @@
 <div align="center">
 
 <a href="https://ravin.is-a.dev"><img src="https://img.shields.io/badge/Portfolio-ravin.is--a.dev-fbbf24?style=for-the-badge&logo=googlechrome&logoColor=090d16" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/ravindra-kumawat-5334a831a"><img src="https://img.shields.io/badge/LinkedIn-Connect-05070d?style=for-the-badge&logo=linkedin&logoColor=fbbf24" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/ravindra-kumawatt"><img src="https://img.shields.io/badge/LinkedIn-Connect-05070d?style=for-the-badge&logo=linkedin&logoColor=fbbf24" alt="LinkedIn" /></a>
 <a href="https://www.instagram.com/ravinn_3"><img src="https://img.shields.io/badge/Instagram-05070d?style=for-the-badge&logo=instagram&logoColor=fbbf24" alt="Instagram" /></a>
 <a href="mailto:ravin.workk@gmail.com"><img src="https://img.shields.io/badge/Email-Get_In_Touch-05070d?style=for-the-badge&logo=gmail&logoColor=fbbf24" alt="Email" /></a>
 
